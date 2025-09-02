@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioHacking Detox - Té Depurativo 7 Days</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-gradient-custom {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+        }
+        .bg-pattern {
+            background-color: #f0fff4;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234caf50' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .ingredient-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-pattern">
+    <!-- Header con countdown y banner promocional -->
+    <header class="bg-gradient-custom text-white py-2 text-center text-sm">
+        <div class="container mx-auto flex justify-center items-center">
+            <span class="animate-pulse mr-2">🔥</span>
+            <span>OFERTA POR TIEMPO LIMITADO | <span id="countdown" class="font-bold">00:30:00</span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-gradient-to-b from-green-50 to-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">LIBERA TU CUERPO DE TOXINAS CON <span class="text-green-600">BIOHACKING DETOX</span></h1>
+                <p class="text-xl text-gray-600 mb-8">El té 100% natural que transformará tu salud digestiva, te ayudará a perder peso y aumentará tu energía en solo 7 días.</p>
+                
+                <div class="flex items-center mb-6">
+                    <div class="flex text-yellow-400 mr-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="text-gray-700">4.8/5 de más de 3,200 clientes satisfechos</span>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-2xl font-bold text-green-600">$29999 ARS</span>
+                        <span class="text-lg text-gray-500 line-through">$39999 ARS</span>
+                    </div>
+                    <a href="#compra" class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-4 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                        COMPRAR AHORA
+                    </a>
+                    <p class="text-center text-gray-500 mt-4">✅ Envío gratis + Garantía de 30 días</p>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-green-100 rounded-2xl transform rotate-3"></div>
+                    <img src="./assets/img/te-bolsa.png" alt="BioHacking Detox Tea" class="relative rounded-2xl shadow-xl w-full max-w-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Problemas/Soluciones -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">¿TE SIENTES IDENTIFICADO CON ALGUNO DE ESTOS PROBLEMAS?</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-red-50 p-6 rounded-xl">
+                    <h3 class="text-xl font-semibold text-red-600 mb-4">ANTES <span class="text-3xl">→</span> Problemas comunes</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Dificultad para bajar de peso</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Falta de energía y cansancio constante</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Problemas para dormir y descansar</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Estreñimiento, inflamación y malestares digestivos</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Cambios de humor repentinos</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Acné y problemas de piel</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Mal aliento</li>
+                        <li class="flex items-start"><span class="text-red-500 mr-2">•</span> Retención de líquidos</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-green-50 p-6 rounded-xl">
+                    <h3 class="text-xl font-semibold text-green-600 mb-4">DESPUÉS <span class="text-3xl">→</span> Con BioHacking Detox</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Eliminación efectiva de toxinas</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Mejora del funcionamiento digestivo</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Pérdida de peso natural</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Alivio del estreñimiento</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Más energía y vitalidad</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Mejor calidad de sueño</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Piel más limpia y saludable</li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2">✓</span> Menos hinchazón y retención de líquidos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Beneficios -->
+    <section class="py-16 bg-gradient-custom text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">BENEFICIOS DE BIOHACKING DETOX</h2>
+            <p class="text-center text-green-100 mb-12">Diseñado científicamente para transformar tu salud desde adentro</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4 relative">
+                        <i class="fas fa-shield-alt text-2xl text-white opacity-30"></i>
+                        <img src="./assets/img/eliminar-toxinas.png" alt="Eliminación de toxinas" class="w-12 h-12 object-cover rounded-full absolute">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Eliminación de Toxinas</h3>
+                    <p>Promueve la eliminación de toxinas en el cuerpo y colon para una limpieza profunda.</p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4 relative">
+                        <i class="fas fa-shield-alt text-2xl text-white opacity-30"></i>
+                        <img src="./assets/img/sist-digestivo.png" alt="Sistema digestivo saludable" class="w-12 h-12 object-cover rounded-full absolute">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Sistema Digestivo Saludable</h3>
+                    <p>Mejora el funcionamiento del sistema digestivo y alivia problemas como estreñimiento e inflamación.</p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4 relative">
+                        <i class="fas fa-shield-alt text-2xl text-white opacity-30"></i>
+                        <img src="./assets/img/perdida-peso.png" alt="Mujer delgada" class="w-12 h-12 object-cover rounded-full absolute">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pérdida de Peso Natural</h3>
+                    <p>Ayuda a promover la pérdida de peso de manera natural y saludable.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-white bg-opacity-10 p-8 rounded-xl">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                        <div class="w-32 h-32 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
+                            <i class="fas fa-certificate text-4xl text-white"></i>
+                            <img src="./assets/img/sello-fda.png" alt="Sello FDA" class="w-32 h-32 object-cover rounded-full absolute">
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 text-center md:text-left">
+                        <h3 class="text-2xl font-bold mb-4">100% NATURAL Y CERTIFICADO</h3>
+                        <p class="mb-4">Nuestro producto cumple con los más altos estándares de calidad, certificado por GMP y FDA.</p>
+                        <div class="flex justify-center md:justify-start space-x-6">
+                            <span class="bg-white bg-opacity-20 px-4 py-2 rounded-lg">GMP</span>
+                            <span class="bg-white bg-opacity-20 px-4 py-2 rounded-lg">FDA</span>
+                            <span class="bg-white bg-opacity-20 px-4 py-2 rounded-lg">100% NATURAL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ingredientes -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">INGREDIENTES NATURALES PODEROSOS</h2>
+            <p class="text-center text-gray-600 mb-12">Una combinación científica de ingredientes 100% naturales</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Ingrediente 1 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Extracto de Betabel</h3>
+                    <p class="text-gray-700">Fuente de betacarotenos, antioxidantes y fibra. Fortalece el sistema inmune y mejora la digestión.</p>
+                </div>
+                
+                <!-- Ingrediente 2 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Hoja de Malva y Malvaisco</h3>
+                    <p class="text-gray-700">Propiedades antiinflamatorias, laxantes y digestivas. Repara mucosas intestinales y alivia trastornos digestivos.</p>
+                </div>
+                
+                <!-- Ingrediente 3 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Linaza en Polvo</h3>
+                    <p class="text-gray-700">Rica en fibra dietética. Mejora la salud digestiva, alivia el estreñimiento y reduce el colesterol.</p>
+                </div>
+                
+                <!-- Ingrediente 4 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Stevia en Polvo</h3>
+                    <p class="text-gray-700">Endulzante natural sin calorías. Antiinflamatorio, anticáncerígeno y modulador del sistema inmune.</p>
+                </div>
+                
+                <!-- Ingrediente 5 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Nopal en Polvo</h3>
+                    <p class="text-gray-700">Alto en fibra, atrapa grasas para eliminarlas. Protege la flora intestinal y previene infecciones estomacales.</p>
+                </div>
+                
+                <!-- Ingrediente 6 -->
+                <div class="bg-green-50 rounded-xl p-6 ingredient-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-green-700 mb-2">Extracto de Plantago</h3>
+                    <p class="text-gray-700">Laxante natural que aumenta el bolo intestinal y evita la constipación, facilitando la evacuación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Cómo Funciona -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">¿CÓMO FUNCIONA BIOHACKING DETOX?</h2>
+            <p class="text-center text-gray-600 mb-12">Resultados visibles en solo 7 días con nuestro método simple</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-green-600 font-bold text-2xl">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Preparación Fácil</h3>
+                    <p class="text-gray-700">Hierve un litro de agua, añade la bolsa de té y deja reposar 5-8 horas. Mezcla con 3 litros de agua fría.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-green-600 font-bold text-2xl">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Consumo Diario</h3>
+                    <p class="text-gray-700">Toma 8 onzas con el desayuno, 8 por la tarde y 8 con la cena. Puedes ajustar según tus necesidades.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-green-600 font-bold text-2xl">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Transformación en 7 Días</h3>
+                    <p class="text-gray-700">Disfruta de los beneficios: más energía, mejor digestión, pérdida de peso y eliminación de toxinas.</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="text-center mb-6">
+                    <h3 class="text-2xl font-bold text-red-600">¡PRECAUCIÓN!</h3>
+                    <p class="text-gray-700">No uses microondas para calentar el agua, ya que esto puede afectar las propiedades de los ingredientes naturales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">OPINIONES DE CLIENTES SATISFECHOS</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"En solo 2 semanas perdí 5 kg sin hacer dieta extrema. Mi energía aumentó y ya no sufro de estreñimiento. ¡Lo recomiendo totalmente!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-3"></div>
+                        <div>
+                            <h4 class="font-semibold">María G.</h4>
+                            <p class="text-sm text-gray-500">Córdoba</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Tenía problemas de inflamación y mala digestión por años. Desde que tomo BioHacking Detox me siento mucho mejor, mi piel mejoró y duermo profundamente."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-3"></div>
+                        <div>
+                            <h4 class="font-semibold">Carlos R.</h4>
+                            <p class="text-sm text-gray-500">Buenos Aires</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"El sabor es agradable y fácil de preparar. En una semana noté cambios, especialmente en mi nivel de energía y en la reducción de la hinchazón abdominal."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-3"></div>
+                        <div>
+                            <h4 class="font-semibold">Ana L.</h4>
+                            <p class="text-sm text-gray-500">Salta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Oferta Especial -->
+    <section id="compra" class="py-16 bg-gradient-custom text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">OFERTA EXCLUSIVA POR TIEMPO LIMITADO</h2>
+                <p class="text-xl mb-8">Obtén hoy nuestro BioHacking Detox 7 Days con un 33% de descuento</p>
+                
+                <div class="bg-white text-gray-800 rounded-xl shadow-2xl p-8 mb-8">
+                    <div class="flex flex-col md:flex-row items-center justify-between mb-8">
+                        <div class="mb-6 md:mb-0">
+                            <img src="https://via.placeholder.com/200x200/f5f5f5/cccccc?text=BioHacking+Detox" alt="BioHacking Detox" class="rounded-lg mx-auto">
+                        </div>
+                        <div class="text-center md:text-left">
+                            <h3 class="text-2xl font-bold mb-2">BioHacking Detox 7 Days</h3>
+                            <p class="mb-4">Tratamiento completo de 7 días</p>
+                            <div class="flex items-center justify-center md:justify-start">
+                                <span class="text-3xl font-bold text-green-600">$29999 ARS</span>
+                                <span class="text-xl text-gray-500 line-through ml-4">$39999 ARS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6 p-4 bg-green-50 rounded-lg">
+                        <h4 class="font-semibold mb-2">✅ Este paquete incluye:</h4>
+                        <ul class="text-left list-disc pl-5">
+                            <li>Suministro completo de té BioHacking Detox para 7 días</li>
+                            <li>Guía de preparación y uso</li>
+                            <li>Envío gratis a todo Argentina</li>
+                            <li>Garantía de satisfacción de 30 días</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="#" class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-4 px-6 rounded-lg transition duration-300 transform hover:scale-105 mb-4">
+                        COMPRAR AHORA
+                    </a>
+                    
+                    <div class="flex items-center justify-center">
+                        <img src="https://via.placeholder.com/40x25/ffffff/000000?text=Visa" alt="Visa" class="mx-1">
+                        <img src="https://via.placeholder.com/40x25/ffffff/000000?text=MC" alt="Mastercard" class="mx-1">
+                        <img src="https://via.placeholder.com/40x25/ffffff/000000?text=Amex" alt="American Express" class="mx-1">
+                        <img src="https://via.placeholder.com/40x25/ffffff/000000?text=PayPal" alt="PayPal" class="mx-1">
+                    </div>
+                </div>
+                
+                <div class="bg-white bg-opacity-20 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">¿Necesitas una transformación más profunda?</h3>
+                    <p class="mb-4">Descubre nuestro <span class="font-bold">Reto Detox de 6 Semanas</span> por solo $156000 ARS</p>
+                    <p class="text-sm">Incluye producto para 2 meses, plan de ejercicio y alimentación, comunidad de apoyo, entrenamientos en vivo, rutinas de GYM y ejercicios en casa (valor total: $240000 ARS)</p>
+                    <a href="#" class="inline-block mt-4 bg-white text-green-600 font-bold py-2 px-6 rounded-lg">CONOCER MÁS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Preguntas Frecuentes -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">PREGUNTAS FRECUENTES</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-2">¿Cuánto tiempo tarda en hacer efecto?</h3>
+                    <p class="text-gray-700">La mayoría de nuestros clientes reportan mejoras notables en los primeros 3-5 días de uso continuo. Los resultados óptimos se obtienen después de completar el tratamiento de 7 días.</p>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-2">¿Es seguro para consumo diario?</h3>
+                    <p class="text-gray-700">Sí, todos nuestros ingredientes son 100% naturales y aprobados por las normas GMP y FDA. No contiene conservantes, colorantes artificiales ni estimulantes dañinos.</p>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-2">¿Puedo usarlo si tengo condiciones médicas?</h3>
+                    <p class="text-gray-700">Si tienes alguna condición médica preexistente o estás bajo medicación, te recomendamos consultar con tu médico antes de comenzar cualquier programa detox.</p>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-2">¿Cómo se prepara correctamente?</h3>
+                    <p class="text-gray-700">Hierve un litro de agua, retira del fuego y añade una bolsa de té. Deja reposar 5-8 horas. Luego mezcla con 3 litros de agua fría. No uses microondas para calentar el agua.</p>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-2">¿Qué pasa si no estoy satisfecho con los resultados?</h3>
+                    <p class="text-gray-700">Ofrecemos una garantía de satisfacción de 30 días. Si no experimentas los beneficios prometidos, te devolvemos tu dinero.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">BioHacking Detox</h3>
+                    <p class="mb-4">Transforma tu salud con nuestro té detox 100% natural. Diseñado científicamente para eliminar toxinas, mejorar la digestión y promover la pérdida de peso.</p>
+                    <p>Hecho en México con ingredientes de la más alta calidad.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contacto</h3>
+                    <p class="mb-2">Av. Santa Fe 505, Mozamire 2B,</p>
+                    <p class="mb-2">Santa Fe, Cuajimalpa de Morelos,</p>
+                    <p class="mb-2">CF 05348, CDMX, México.</p>
+                    <p class="mb-2">Email: info@biohackingdetox.com</p>
+                    <p>Teléfono: +52 55 1234 5678</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Aviso Legal</h3>
+                    <p class="mb-4">Este producto no es un medicamento. Los resultados pueden variar dependiendo de cada persona. Consulte a su médico antes de comenzar cualquier programa de salud.</p>
+                    <p>© 2023 BioHacking Detox. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown timer
+        function startTimer(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+                
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+                
+                display.textContent = hours + ":" + minutes + ":" + seconds;
+                
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+        
+        window.onload = function () {
+            const thirtyMinutes = 30 * 60,
+                display = document.querySelector('#countdown');
+            startTimer(thirtyMinutes, display);
+        };
+    </script>
+</body>
+</html>
